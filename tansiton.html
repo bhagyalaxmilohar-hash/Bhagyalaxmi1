@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .box{
+            width: 300px;
+            height: 300px;
+            border: 10px solid rgb(7, 5, 2);
+            background-color: rgb(16, 107, 107);
+            border-radius: 50%;
+          transition:transform 5s ease-out,background-color 3s:linear ;
+        }
+        .box:hover{
+          transform: scale(0.5);
+          background-color: rgb(86, 86, 222);
+        }
+        .box2{
+            width: 300px;
+            height: 300px;
+            border: 10px solid rgb(23, 15, 2);
+            background-color: rgb(240, 197, 218);
+            border-radius: 50%;
+          transition:transform 5s ease-out,background-color 3s:linear ;
+        }
+        .box2:hover{
+          
+          transform: scale(0.5);
+          background-color: rgb(122, 102, 122);
+        }
+        .parent{
+            display:flex; justify-content: space-evenly;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box"></div>
+    <div class="box2"></div>
+    </div>
+    
+</body>
+</html>

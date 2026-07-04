@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbars07 {
+            display: flex;
+            align-items: center;
+            height: 70px;
+            justify-content: space-between;
+            background-color: rgb(102, 12, 143);
+            border: 2px solid rgb(42, 23, 60);
+              position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+        }
+
+        .nameheading121 {
+            color: aliceblue;
+        }
+       .aaa  a{
+            color: rgb(255, 255, 255);
+            text-decoration: none
+        
+            
+            
+        }
+
+        .hero-section {
+            background-image: url(sunset.jpg);
+            height: 550px;
+
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: top 10px;
+
+
+
+        }
+
+        .font {
+            margin-left: 500px;
+        }
+
+        .button {
+            display: flex;
+            flex-direction: row;
+
+
+        }
+
+        .b1 {
+
+            background-color: rgb(179, 7, 76);
+            border: 2px solid blacks;
+            border-radius: 3px
+        }
+
+
+        .Aboutme {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            margin-right: 500px;
+
+        }
+
+
+        .img {
+
+            border: 1px solid rgb(7, 24, 39);
+            margin-left: 250px;
+
+
+        }
+
+
+        .card {
+            height: 300px;
+            width: 280px;
+            display: flex;
+            flex-direction: column;
+            border: 2px solid rgb(89, 18, 136);
+            border-radius: 10%;
+            box-shadow: 5px 5px 10px 10px;
+            transition: transform 2s ease-out, background-color 3s linear
+        }
+
+
+
+
+
+        .card:hover {
+            transform: scale(0.9);
+        }
+
+        .card img {
+            height: 250px;
+            width: 270px;
+            padding-top: 4px;
+            margin-left: 4px;
+
+
+
+        }
+
+        .info {
+            text-align: center;
+        }
+
+        .p {
+            width: 90%;
+            height: 8px;
+            background-color: rgb(223, 185, 219);
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        .c {
+            width: 80%;
+            background-color: rgb(89, 18, 136);
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .p1 {
+            width: 90%;
+            height: 8px;
+            background-color: rgb(223, 185, 219);
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        .c1 {
+            width: 90%;
+            background-color: rgb(89, 18, 136);
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .p2 {
+            width: 90%;
+            height: 8px;
+            background-color: rgb(223, 185, 219);
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        .c2 {
+            width: 70%;
+            background-color: rgb(89, 18, 136);
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .p3 {
+            width: 90%;
+            height: 8px;
+            background-color: rgb(223, 185, 219);
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        .c3 {
+            width: 30%;
+            background-color: rgb(89, 18, 136);
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .p4 {
+            width: 90%;
+            height: 8px;
+            background-color: rgb(223, 185, 219);
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        .c4 {
+            width: 50%;
+            background-color: rgb(89, 18, 136);
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .p5 {
+            width: 90%;
+            height: 8px;
+            background-color: rgb(223, 185, 219);
+            border-radius: 10px;
+            margin-left: 5px;
+        }
+
+        .c5 {
+            width: 90%;
+            background-color: rgb(89, 18, 136);
+            height: 100%;
+            border-radius: 20px;
+        }
+
+
+
+
+
+        .parent1 {
+            display: flex;
+            flex-direction: row;
+            border: 100%;
+
+            justify-content: center;
+            margin-top: 100px;
+            gap: 50px;
+        }
+
+        .card1 {
+            height: 450px;
+            border-color: rgb(193, 108, 108);
+            border: 1px solid black;
+            margin: 20px;
+            text-align: center;
+            background-color: rgb(175, 206, 222);
+            box-shadow: 5px 5px 10px 10px;
+            transition: transform 2s ease-out, background-color 2s linear;
+
+        }
+
+        .card1:hover {
+            transform: scale(0.9);
+        }
+
+        .card1 button1 {
+            background-color: rgb(171, 26, 26);
+            border: 3px solid red;
+            border-radius: 20px;
+            padding-top: 5px;
+
+        }
+
+        .maincard {
+            display: flex;
+            justify-content: space-evenly;
+            transition: transform 3s linear;
+            margin-top: 50px;
+        }
+
+        .maincard:hover {
+            transform: scale(o.3);
+        }
+
+
+        .parent2 {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly
+        }
+
+        .card2 {
+            display: flex;
+            flex-direction: row;
+            height: 210px;
+            width: 400px;
+            display: flex;
+            border-color: rgb(26, 5, 5);
+            border: 10px solid black;
+            margin: 20px;
+            text-align: center;
+            background-color: rgb(104, 68, 133);
+            color: aliceblue;
+            box-shadow: 5px 5px 10px 10px;
+            transition: transform 2s ease-out, background-color 2s linear;
+        }
+
+        .card2:hover {
+            transform: scale(0.9);
+        }
+
+        .card2 img {
+            height: 210px;
+
+        }
+
+        .demo10 {
+            display: flex;
+            background-color: rgb(36, 36, 74);
+            color: aliceblue;
+            height: 60px;
+            align-items: center;
+            margin-top: 70%;
+             position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            flex-direction: column
+         
+        }
+        .table{
+            align-items: center;
+        }
+        .demo101{
+            display: flex;
+            text-align: center;
+            
+        }
+        .demo102{
+            text-align: center;
+        }
+
+        .new{
+              display: flex;
+             
+          
+          }
+          .new1{
+
+            display: flex;
+            flex-direction:column;
+            height: 200px;
+            width: 150px;
+
+          }
+          .newcard{
+            display: flex;
+             flex-direction: column;
+            border: 5px solid black;
+          }
+          #a{
+            text-align: center;
+            align-items: center;
+          }
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbars07">
+        <div class="Name">
+
+            <div class="nameheading121">
+                <h1 class="bhagya">Bhagyalaxmi</h1>
+
+            </div>
+        </div>
+
+        <div class="aaa">
+            <a href="About_me.html">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skill</a>
+            <a href="#">Project</a>
+            <a href="#">Education</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+    <div class="hero-section">
+        <div class="font">
+            <h2>HI,I'M</h2>
+            <H1 class="namecolor">Bhagyalaxmi Lohar</H1>
+            <h1>FRONTEND DEVELOPER</h1>
+            <h3>I Build beautiful, responsive and user-Friendly</h3>
+            <h3>Websates using HTMl,CSS and JavaScript.</h3>
+            <div class="button">
+                <div>
+                    <button class="b1">↓ Download CV</button>
+
+                </div>
+
+                <div>
+                    <button class="b2">
+                        ✈️ Hire Me
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="Aboutme">
+
+        <div class="img">
+            <img src="phone.jpg" height: 300px; width: 200px;>
+        </div>
+        <div class="information">
+            <h1>ABOUT ME</h1>
+            <H2>Hello! I'm Bhagyalaxmi Lohar</H2>
+            <h3> I am a passionate Frotend Developer who loves to create </h3>
+            <h3>beautiful and function websites. I enjoy turnig design into</h3>
+            <h3>reality throuth code</h3>
+            <pre> </pre>
+
+            <h3>👤Name : Bhagyalaxmi Lohar</h3>
+            <h3>✉️Email : bhagyalaxmilohar@gamil.com</h3>
+            <h3>📍From : Latur Maharashtra</h3>
+            <h3>💼 Freelance : Available</h3>\
+        </div>
+    </div>
+    <h1 align="center">My Skill</h1>
+    <div class="maincard">
+
+        <div class="card">
+            <div calss="img">
+                <img src="html.jpg">
+            </div>
+            <div class="info">HTML</div>
+
+            <div class="p">
+                <div class="c">
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div calss="img">
+                <img src="aacc.webp">
+            </div>
+            <div class="info">CSS</div>
+
+            <div class="p2">
+                <div class="c2">
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div calss="img">
+                <img src="bootstrap.jpg">
+            </div>
+            <div class="info">Bootstrap</div>
+
+            <div class="p3">
+                <div class="c3">
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div calss="img">
+                <img src="javascript.jpg">
+            </div>
+            <div class="info">JAVASCRIPT</div>
+
+            <div class="p4">
+                <div class="c4">
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="card">
+                <div calss="img">
+                    <img src="java.jpg">
+                </div>
+                <div class="info">JAVA</div>
+
+                <div class="p5">
+                    <div class="c5">
+                    </div>
+                </div>
+            </div>
+    </div>
+
+    </div>
+    <div class="randam">
+        <h1 ALIGN="center">MY PROJECT</h1>
+
+    </div>
+    <div class="parent1">
+
+        <div class="card1">
+            <img src="ee.jpg" height="200" width="300">
+            <h1>E-commers Website</h1>
+            <h4>A responsive e-commers.</h4>
+            <h4>website disign</h4>
+            <div class="child" style="padding: 20px;">
+                <button1>sView More</h3>
+                </button1>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="laptop.jpg" height="200" width="300">
+            <h1>Portfolio Website</h1>
+            <h4>A Personal portpolio wbsite</h4>
+            <H4> using HTML & CSS</H4>
+            <div class="child" style="padding: 20px;">
+
+
+                <button1>View More</button>
+            </div>
+        </div>
+
+        <div class="card1">
+            <img src="dash1.jpg" height="200" width="300">
+            <h1>Dashbord Website</h1>
+            <h4>A modern dashbord</h4>
+            <h4>UI design</h4>
+            <div class="child">
+
+
+                <button1>View More </button1>
+            </div>
+        </div>
+    </div>
+    <div class="randam">
+        <h1 ALIGN="center">Education</h1>
+
+    </div>
+
+    <div class="parent2">
+
+        <div Class="card2">
+            <div class="img2">
+                <img src="Education.jpg">
+            </div>
+            <div class="font2">
+                <h2>Diploma</h2>
+                <h4>Compater Engineering</h4>
+                <h4>Government Polytechnic</h4>
+                <h4>Gondia 2017-2020</h4>
+
+            </div>
+        </div>
+
+
+        <div Class="card2">
+            <div class="img2">
+                <img src="Education.jpg">
+            </div>
+            <div class="font2">
+                <h2>Bacheloor's Degree</h2>
+                <h4>B.Sc.(Information Technology)</h4>
+                <h4>Savitribai Phule Pune University</h4>
+                <h4>pune 2020-2023</h4>
+
+            </div>
+        </div>
+
+        <div Class="card2">
+            <div class="img2">
+                <img src="Education.jpg">
+            </div>
+            <div class="font2">
+                <h2>Master's Degree</h2>
+                <h4>M.sc(compatur science)</h4>
+                <h4>Savitribai Pgule University</h4>
+                <h4>pune 2023-2025</h4>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="randam">
+        <h1 ALIGN="center">CONTACT ME</h1>
+
+    </div>
+
+
+    <DIV class="table"><table width="300px">
+        <tr>
+            <TD> <input type="TEXT" placeholder="Your Name">
+            </TD>
+
+            <TD> <input type="TEXT" placeholder="Your E-mail">
+            </TD>
+        </tr>
+        <tr clospan="1">
+            <TD>
+                <input type="text" placeholder="Your Maessage">
+            </TD>
+        </tr>
+
+    </table></DIV>
+
+
+
+    <div class="just">
+        <button class="b1"> Send Message ✈️</button>
+
+    </div>
+
+
+
+    <div class="demo10">
+        <div class="demo101">
+            <div>
+                <img src="facebook.jpg" height="30px" width="30px">
+            </div>
+            <img src="insta.jpg" height="30px" width="30px">
+
+            <div>
+                <img src="linkdin.jpg" height="30px" width="30px">
+            </div>
+
+            <div>
+                <img src="github.jpg" height="30px" width="30px">
+            </div>
+        </div>
+
+        <div class="demo102">
+            <div>
+                Bhagyalaxxmi vyankst lohar,All Rigth to wisite My Website
+
+            </div>
+
+        </div>
+        <h1>hii</h1>
+
+
+
+    </div>
+
+
+   
+</body>
+
+</html>
